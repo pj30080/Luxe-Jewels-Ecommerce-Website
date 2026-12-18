@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" role="img" aria-label="LUXE JEWELS">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f7f2e7"/>
+      <stop offset="100%" stop-color="#ebe1cd"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#dfc07a"/>
+      <stop offset="50%" stop-color="#c59b43"/>
+      <stop offset="100%" stop-color="#9f7928"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="600" fill="url(#bg)"/>
+  <g transform="translate(300 265)" fill="none" stroke="url(#gold)" stroke-width="5">
+    <polygon points="0,-78 68,-26 0,78 -68,-26"/>
+    <polyline points="-68,-26 68,-26"/>
+    <polyline points="-38,-55 0,-26 38,-55"/>
+    <polyline points="-38,-55 0,-78 38,-55"/>
+    <line x1="0" y1="-26" x2="0" y2="78"/>
+  </g>
+  <text x="300" y="395" text-anchor="middle" font-family="Georgia, serif" font-size="24" letter-spacing="6" fill="#5c554c">
+    LUXE JEWELS
+  </text>
+</svg>

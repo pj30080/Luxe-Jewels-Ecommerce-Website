@@ -1,0 +1,14 @@
+{
+  "name": "luxe-jewels-fullstack",
+  "version": "1.0.0",
+  "description": "LUXE JEWELS Full-Stack Luxury Jewellery E-Commerce Website",
+  "private": true,
+  "scripts": {
+    "dev": "node start-dev.cjs",
+    "dev:backend": "npm --prefix backend run dev",
+    "dev:frontend": "npm --prefix my_web run dev",
+    "start:backend": "npm --prefix backend start",
+    "build": "npm --prefix my_web run build",
+    "lint": "npm --prefix my_web run lint"
+  }
+}
